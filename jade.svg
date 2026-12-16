@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="236" viewBox="0 0 1100 236" role="img" aria-label="Hi, I'm Jade. AI tools, web apps and data.">
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#062d2c"/><stop offset="1" stop-color="#0a4942"/></linearGradient>
+    <linearGradient id="ink"><stop stop-color="#60c8ae"/><stop offset=".55" stop-color="#c4ffe1"/><stop offset="1" stop-color="#4cb8a6"/></linearGradient>
+  </defs>
+  <rect width="1100" height="236" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.5" opacity=".82">
+    <path d="M 480 270 C 645 240, 805 -105, 1150 27"/>
+    <path d="M 480 267 C 651 229, 800 -92, 1150 32"/>
+    <path d="M 480 264 C 657 218, 795 -79, 1150 37"/>
+    <path d="M 480 261 C 663 207, 790 -66, 1150 42"/>
+    <path d="M 480 258 C 669 196, 785 -53, 1150 47"/>
+    <path d="M 480 255 C 675 185, 780 -40, 1150 52"/>
+    <path d="M 480 252 C 681 174, 775 -27, 1150 57"/>
+    <path d="M 480 249 C 687 163, 770 -14, 1150 62"/>
+    <path d="M 480 246 C 693 152, 765 -1, 1150 67"/>
+    <path d="M 480 243 C 699 141, 760 12, 1150 72"/>
+    <path d="M 480 240 C 705 130, 755 25, 1150 77"/>
+    <path d="M 480 237 C 711 119, 750 38, 1150 82"/>
+    <path d="M 480 234 C 717 108, 745 51, 1150 87"/>
+    <path d="M 480 231 C 723 97, 740 64, 1150 92"/>
+    <path d="M 480 228 C 729 86, 735 77, 1150 97"/>
+    <path d="M 480 225 C 735 75, 730 90, 1150 102"/>
+    <path d="M 480 222 C 741 64, 725 103, 1150 107"/>
+    <path d="M 480 219 C 747 53, 720 116, 1150 112"/>
+    <path d="M 480 216 C 753 42, 715 129, 1150 117"/>
+    <path d="M 480 213 C 759 31, 710 142, 1150 122"/>
+    <path d="M 480 210 C 765 20, 705 155, 1150 127"/>
+    <path d="M 480 207 C 771 9, 700 168, 1150 132"/>
+    <path d="M 480 204 C 777 -2, 695 181, 1150 137"/>
+    <path d="M 480 201 C 783 -13, 690 194, 1150 142"/>
+    <path d="M 480 198 C 789 -24, 685 207, 1150 147"/>
+    <path d="M 480 195 C 795 -35, 680 220, 1150 152"/>
+    <path d="M 480 192 C 801 -46, 675 233, 1150 157"/>
+    <path d="M 480 189 C 807 -57, 670 246, 1150 162"/>
+    <path d="M 480 186 C 813 -68, 665 259, 1150 167"/>
+    <path d="M 480 183 C 819 -79, 660 272, 1150 172"/>
+    <path d="M 480 180 C 825 -90, 655 285, 1150 177"/>
+    <path d="M 480 177 C 831 -101, 650 298, 1150 182"/>
+    <path d="M 480 174 C 837 -112, 645 311, 1150 187"/>
+    <path d="M 480 171 C 843 -123, 640 324, 1150 192"/>
+    <path d="M 480 168 C 849 -134, 635 337, 1150 197"/>
+  </g>
+  <circle cx="967" cy="48" r="14" fill="#e4ffae"/>
+  <text x="54" y="122" font-family="Arial, sans-serif" font-weight="700" font-size="84" letter-spacing="-3" fill="#f2fff9">Hi, I'm Jade<tspan fill="#d9ff9e">.</tspan></text>
+  <text x="59" y="179" font-family="monospace" font-size="25" letter-spacing="2" fill="#a3e6d4">AI TOOLS / WEB APPS / DATA</text>
+</svg>
