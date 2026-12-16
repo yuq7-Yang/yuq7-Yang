@@ -1,19 +1,19 @@
 ![Hi, I'm Jade. AI tools, web apps and data.](./jade.svg)
 
-I build software for trade shows. Sometimes that means figuring out which booth number to trust when two exhibitor lists disagree. Sometimes it means making sure two people can’t win the last prize.
+I build **AI tools and web applications** with Python and JavaScript. I like working on problems where the answer depends on what a system can verify. When two data sources disagree, which value should a pipeline keep? When two requests arrive at once, how can a server enforce a shared limit?
 
-On Fridays, I use a different kind of tool. Review and Reflection helps me answer two questions. **What did I actually get done this week, and what should I change next week?**
+I'm also exploring **computer vision**, especially how image resolution affects a model’s ability to detect small objects.
 
 ## Selected projects
 
-**[Expo Data ↗](https://github.com/yuq7-Yang/expo-data)** · Data engineering  
-A Codex skill for reconciling exhibitor records across spreadsheets, brochures and websites. Each field keeps a link to its source.
+**[Data Governance ↗](https://github.com/yuq7-Yang/expo-data)** · Data engineering  
+A Codex skill for matching records across datasets, resolving conflicting values and tracking the source of each field.
 
 **[Lucky Prize Wheel ↗](https://github.com/yuq7-Yang/Lucky-Prize-Wheel)** · Web development  
-A mobile prize draw with separate prize pools for registered buyers and visitors who submit proof of purchase.
+A mobile web app that separates client-side animation from server-side random selection and inventory control.
 
 **[Review and Reflection ↗](https://github.com/yuq7-Yang/Review-and-Reflection)** · AI agents  
-A skill that turns local files and activity logs into weekly, monthly and yearly reviews with concrete next steps.
+An agent skill that reconstructs a timeline from local files and logs, then generates structured reports.
 
 **[Small Object Detection ↗](https://github.com/yuq7-Yang/YOLOv11-Based-Small-Object-Detection-System-Demo-for-UAV-Aerial-Images)** · Computer vision · Fork  
 A project I’m exploring to understand how a detector can spot objects only a few pixels across in drone images.
@@ -21,17 +21,17 @@ A project I’m exploring to understand how a detector can spot objects only a f
 <details>
 <summary><strong>How the projects work · code and technical notes</strong></summary>
 
-### Expo Data
+### Data Governance
 
 The [source rules](https://github.com/yuq7-Yang/expo-data/blob/main/references/source-authority.md) define which source to trust for each field. A [Python validator](https://github.com/yuq7-Yang/expo-data/blob/main/scripts/validate_governance.py) checks the release manifest before publication. Personal information stays separate from the published data.
 
 ### Lucky Prize Wheel
 
-The [local preview](https://github.com/yuq7-Yang/Lucky-Prize-Wheel/blob/main/preview.html) uses sample data. In the live flow, the server verifies eligibility, determines the result and manages prize inventory. The [JavaScript client](https://github.com/yuq7-Yang/Lucky-Prize-Wheel/blob/main/wheel.js) displays the result.
+The [local preview](https://github.com/yuq7-Yang/Lucky-Prize-Wheel/blob/main/preview.html) runs on mock data. In production, the server validates requests and enforces inventory limits across concurrent draws. The [JavaScript client](https://github.com/yuq7-Yang/Lucky-Prize-Wheel/blob/main/wheel.js) animates the result returned by the API.
 
 ### Review and Reflection
 
-The same skill works across Codex, Claude Code and Cursor. It reconstructs a timeline from local evidence, asks what went wrong and carries open questions into the next review.
+Codex, Claude Code and Cursor can all read the same `SKILL.md` file. It defines how the agent collects evidence, organizes it by time period and carries unresolved questions into the next report.
 
 ### Small Object Detection
 
